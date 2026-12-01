@@ -18,6 +18,6 @@ A collection of Python programming projects and assignments completed throughout
 - **Description:** Python program that uses conditional logic to calculate event registration fees, discounts, and additional charges.
 - **Repository:** [View Project](https://github.com/ellyxf/MIS310-Event-Registration)
 ### 4. AI-Powered News Summarization Application
-- **Assignment:** Building Your First RAG App
+- **Assignment:** Building First RAG App
 - **Description:** A Python-based RAG application that integrates NewsAPI and OpenRouter to retrieve news articles and generate AI-powered summaries.
 - **Repository:** [View Project](https://github.com/ellyxf/MIS310-RAG-News-Application)
