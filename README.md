@@ -13,3 +13,7 @@ A collection of Python programming projects and assignments completed throughout
 - **Assignment:** Individual Assignment 1
 - **Description:** Python program that calculates estimated travel distances using travel time and average speed.
 - **Repository:** [View Project](https://github.com/ellyxf/MIS310-Route-Planning)
+### 3. Campus Event Registration Program
+- **Assignment:** Individual Assignment 5
+- **Description:** Python program that uses conditional logic to calculate event registration fees, discounts, and additional charges.
+- **Repository:** [View Project](https://github.com/ellyxf/MIS310-Event-Registration)
