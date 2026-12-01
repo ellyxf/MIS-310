@@ -1,2 +1,2 @@
-# MIS-310
-Contemporary Business Applications Development 
+# MIS310- Portfolio
+A portfolio of Python programming projects completed throughout my MIS 310 course. 
