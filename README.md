@@ -25,3 +25,7 @@ A collection of Python programming projects and assignments completed throughout
 - **Assignment:** Midterm Individual Project
 - **Description:** A collection of Python GUI applications for employee record management and university information using Tkinter, Pandas, and Pillow.
 - **Repository:** [View Project](https://github.com/ellyxf/MIS310-Midterm-Project)
+### 6. Lecture-to-Notes Summarizer
+- **Assignment:** Final Group Project
+- **Description:** An AI-powered Python application that converts lecture transcripts and PDF documents into customizable study notes using Tkinter, PyMuPDF, and the Google Gemini API.
+- **Repository:** [View Project](https://github.com/ellyxf/MIS310-Final-Project)
